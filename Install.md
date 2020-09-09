@@ -1,13 +1,13 @@
-# Документация ReSearch
+# ReSearch documentation
 ***
-**ReSearch** - это python-репозиторий с открытым исходным кодом для извлечения данных из файлов и веб-страниц.
+** ReSearch ** is an open source python repository for extracting data from files and web pages.
 
-Что бы начать пользоваться репозиторием, для начала установите python c его [официальной страницы](https://www.python.org/downloads/). После установите пакет research через консоль.
+To start using the repository, first install python from its [official page] (https://www.python.org/downloads/). Then install the research package through the console.
 
-**> pip install research**
+**> pip install research **
 
-Репозиторий делится на части связанные с форматами и операциями. Вот так выглядит общий вызов функций:
+The repository is divided into parts related to formats and operations. This is how the general function call looks like:
 
-**research.формат.метод(аргументы)**
+** research.format.method (arguments) **
 
-В меню вы найдете возможные форматы и операции.
+In the menu, you will find the possible formats and operations.
