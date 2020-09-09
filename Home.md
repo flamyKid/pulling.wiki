@@ -1,25 +1,13 @@
-# ReSearch documentation
-
-**ReSearch** is an open source python repository for extracting data from files and web pages.
-
-To start using the repository, first install python from its [official page](https://www.python.org/downloads/). Then install the research package through the console.
-
-**>pip install research**
-
-After that, in your file you need to import research:
-
-**import research**
-
-The repository is divided into parts related to formats and operations. This is how the general function call looks like:
-
-**research.format.method (arguments)**
-
-# Link
-
-If you have questions about ReSearch or have problems, then please write adequately! Thank you very much for your understanding.
-
-You can support me or omit me in my profiles using these links:
-
-gmail - ryaboshapkoseraph@gmail.com
-
-github - [https://github.com/ItYaS](https://github.com/ItYaS)
+<h1><u>Документация ReSearch</u></h1>
+				<p><b style="color: #000;">ReSearch</b> - это python-репозиторий с открытым исходным кодом для извлечения данных из файлов и веб-страниц.</p>
+				<p>Что бы начать пользоваться репозиторием, для начала установите python c его <a href="https://www.python.org/downloads/">официальной страницы</a>. После установите пакет research через консоль.</p>
+				<b>> pip install research</b>
+				<p>Репозиторий делится на части связанные с форматами и операциями. Вот так выглядит общий вызов функций:</p>
+				<b>research.формат.метод(аргументы)</b>
+				<p>В меню вы найдете возможные форматы и операции.</p>
+			</div>
+				<h1><u>Связь</u></h1>
+				<p>Если у вас есть вопросы о ReSearch или возникли проблемы, то прошу вас, пишите адекватно! Большое спасибо за понимание.</p>
+				<p>Поддержать меня или опустить можно в моих профилях по этим ссылкам:</p>
+				<p>gmail - ryaboshapkoseraph@gmail.com</p>
+				<p>github - <a href="https://github.com/ItYaS">https://github.com/ItYaS</a></p>
