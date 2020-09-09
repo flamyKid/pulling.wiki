@@ -6,6 +6,10 @@ To start using the repository, first install python from its [official page](htt
 
 **>pip install research**
 
+After that, in your file you need to import research:
+
+**import research**
+
 The repository is divided into parts related to formats and operations. This is how the general function call looks like:
 
 **research.format.method (arguments)**
