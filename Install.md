@@ -16,10 +16,10 @@ The repository is divided into parts related to formats and operations. This is 
 
 # Link
 
-Если у вас есть вопросы о ReSearch или возникли проблемы, то прошу вас, пишите адекватно! Большое спасибо за понимание.
+If you have questions about ReSearch or have problems, then please write adequately! Thank you very much for your understanding.
 
-Поддержать меня или опустить можно в моих профилях по этим ссылкам:
+You can support me or omit me in my profiles using these links:
 
 gmail - ryaboshapkoseraph@gmail.com
 
-github - <a href="">https://github.com/ItYaS</a>
+github - [https://github.com/ItYaS](https://github.com/ItYaS)
