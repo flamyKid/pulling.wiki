@@ -13,5 +13,3 @@ After that, in your file you need to import research:
 The repository is divided into parts related to formats and operations. This is how the general function call looks like:
 
 **research.format.method (arguments)**
-
-In the menu, you will find the possible formats and operations.
