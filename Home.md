@@ -10,7 +10,7 @@ After that you need to import it into a file:
 
 The repository is divided into parts related to formats and operations. This is what a general function call looks like:
 
-**research.format.method(arguments) **
+**research.format.method(arguments)**
 
 In the menu you will find possible formats and operations.
 # Communication
