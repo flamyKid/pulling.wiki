@@ -1,13 +1,13 @@
-# .rtf format
+# The .rtf format
 Call the function of this format:
 
-**pulling.rtf_format.function(s) **
+**pulling.rtf_format.function(arguments) **
 ## Possible methods:
 **get_text(path, coding='utf-8')** is a function that returns two lists, the first is text from a file, where list elements are sentences in the file and the second is text styles. In the first list, each sublist is a string of text.
 
 path - the path to the required file.
 
-Encoding - encoding for decoding. The default encoding is utf-8.
+coding - encoding for decoding. The default encoding is utf-8.
 
 
 **find_text(path, pattern_list, coding='utf-8')** - a function that returns matches from the text of a file in the form of a dictionary, where the key is a match and the value is a search pattern by which a match was found.
