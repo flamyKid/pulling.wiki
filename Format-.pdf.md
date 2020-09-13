@@ -1,4 +1,4 @@
-# .pdf format
+# The .pdf format
 Call the function of this format:
 
 **pulling.pdf_format.function(arguments)**
