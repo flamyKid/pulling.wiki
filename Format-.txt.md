@@ -1,45 +1,45 @@
-# Формат .txt
+# .txt format
 
-Вызов функции этого формата:
+Call the function of this format:
 
-**research.txt_format.функция(аргументы)**
-## Возможные методы:
-**get_text(path, coding='utf-8')** - функция, которая возвращает текст из файла, в виде списка, где элементы списка - это предложения в файле.
+**pulling.txt_format.function(arguments)**
+## Possible methods:
+**get_text(path, coding='utf-8')** is a function that returns text from a file as a list where list elements are sentences in the file.
 
-path - путь к нужному файлу.
+path - the path to the desired file.
 
-coding - кодировка для декодирования. По умолчанию стоит кодировка utf-8.
-
-
-**find_text(path, pattern_list, coding='utf-8')** - функция, которая возвращает совпадения из текста файла в виде словаря, где ключ - это совпадение, а значение - это шаблон поиска по которому было найдено совпадение.
-
-path - путь до нужного файла.
-
-pattern_list - список с шаблонами, где каждый шаблон является отдельным элементом списка.
-
-coding - кодировка для декодирования. По умолчанию стоит кодировка utf-8.
+coding - encoding for decoding. The default encoding is utf-8.
 
 
-**write_text(path, line_list, mode='w', coding='utf-8')** - функция, которая записывает текст в файл и сохраняет его.
+**find_text(path, pattern_list, coding='utf-8')** - a function that returns matches from the text of a file as a dictionary, where the key is a match, and the value is a search pattern by which the match was found.
 
-path - путь файла в который надо записать.
+path - the path to the required file.
 
-line_list - список со строками, которые нужно сохранить в файле.
+pattern_list - a list with templates where each template is a separate list element.
 
-mode - режим открытия файла. По умолчанию стоит режим чтения 'w'.
+coding - encoding for decoding. Encoding is utf-8 by default.
 
-coding - кодировка для декодирования. По умолчанию стоит кодировка utf-8.
+
+**write_text(path, line_list, mode='w', coding='utf-8')** - a function that writes text to a file and saves it.
+
+path - the path of the file to which it should be written.
+
+line_list - a list with lines to be saved to the file.
+
+mode - open file mode. The default mode is reading 'w'.
+
+coding - encoding for decoding. The default encoding is utf-8.
 			
 
 
-**replace_text(path, new_path, replacement_dict, coding='utf-8', new_coding='utf-8')** - функция, которая принимает словарь со словами, заменяет слова и сохраняет эти изменения в новом файле.
+**replace_text(path, new_path, replacement_dict, coding='utf-8', new_coding='utf-8')** - function that accepts dictionary with words, substitutes words and saves these changes in new file.
 
-path - путь файла из которого надо взять текст.
+path - the path of the file from which the text should be taken.
 
-new_path - путь файла, в который надо записать изменения. Если ввести тот же путь, то изменения сохранятся в этом файле.
+new_path - the path of the file where the changes should be written. If you enter the same path, the changes will be saved in this file.
 
-replacement_dict - словарь со словами, где ключ - это слово, которое надо заменить, а значение - слово на которое надо заменить.
+replacement_dict - dictionary with words where key is a word to be replaced and value is a word to be replaced.
 
-coding - кодировка для декодирования. По умолчанию стоит кодировка utf-8.
+coding - encoding for decoding. The default encoding is utf-8.
 
-new_coding - кодировка для кодирования. По умолчанию стоит кодировка utf-8.
+new_coding - encoding for encoding. The default encoding is utf-8.
