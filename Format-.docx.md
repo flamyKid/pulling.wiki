@@ -1,15 +1,15 @@
-# Формат .docx
-Вызов функции этого формата:
+# The .docx format
+Call the function of this format:
 
-**pulling.docx_format.функция(аргументы)**
-## Возможные методы:
-**get_text(path)** - функция, которая возвращает текст из файла, в виде списка, где элементы списка - это предложения в файле.
+**pulling.docx_format.function(arguments)**
+## Possible methods:
+**get_text(path)** is a function that returns text from a file as a list, where list elements are sentences in the file.
 
-path - путь к нужному файлу.
+path - the path to the desired file.
 
 
-**find_text(path, pattern_list)** - функция, которая возвращает совпадения из текста файла в виде словаря, где ключ - это совпадение, а значение - это шаблон поиска по которому было найдено совпадение.
+**find_text(path, pattern_list)** - a function that returns matches from a file in the form of a dictionary, where the key is a match and the value is a search pattern by which a match was found.
 
-path - путь до нужного файла.
+path - the path to the required file.
 
-pattern_list - список с шаблонами, где каждый шаблон является отдельным элементом списка.
+pattern_list - a list with templates where each template is a separate list element.
