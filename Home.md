@@ -16,7 +16,7 @@ In the menu you will find possible formats and operations.
 # Communication
 If you have any questions about ReSearch or have problems, please, write adequately! Thank you very much for your understanding.
 
-You can support me or omit me in my profiles via these links:
+You can support me or omit me in my profiles:
 
 gmail - ryaboshapkoseraph@gmail.com
 
