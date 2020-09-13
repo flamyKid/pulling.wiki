@@ -1,34 +1,34 @@
-# Формат .csv
-Вызов функции этого формата:
+# .csv format
+Call the function of this format:
 
-**pulling.csv_format.функция(аргументы)**
-## Возможные методы:
-**get_data(path)** - функция, которая возвращает данные из файла, в виде списка, где каждый вложенный список - это строка из файла, а элементы вложенного списка - это столбцы в строке.
+**pulling.csv_format.function(arguments)**
+## Possible methods:
+**get_data(path)** is a function that returns data from a file as a list, where each sublist is a row from the file and the sublist elements are columns in a row.
 
-path - путь к нужному файлу.
-
-
-**find_data(path, pattern_list)** - функция, которая возвращает совпадения из данных файла в виде списка, где элементы это совпадающие по шаблону строки.
-
-path - путь до нужного файла.
-
-pattern_list - список с шаблонами, где каждый шаблон является отдельным элементом списка.
+path - is the path to the desired file.
 
 
-**write_data(path, data_list, mode='w')** - функция, которая записывает данные в файл и сохраняет его.
+**find_data(path, pattern_list)** - a function that returns matches from file data in the form of a list, where the elements are the rows that match in the template.
 
-path - путь файла в который надо записать данные.
+path - the path to the required file.
 
-data_list - список, где каждый вложенный список это строка, которую нужно сохранить в файле. А элементы вложенного списка -  это столбцы в строке.
-
-mode - режим открытия файла. По умолчанию стоит режим чтения 'w'.
+pattern_list - a list with templates where each template is a separate element in the list.
 
 
+**write_data(path, data_list, mode='w')** - a function that writes data to a file and saves it.
 
-**replace_data(path, new_path, replacement_dict)** - функция, которая принимает словарь с данными, заменяет данные и сохраняет эти изменения в новом файле.
+path - the path of the file in which the data should be written.
 
-path - путь файла из которого надо взять данные.
+data_list - a list, where each sublist is a string, which should be saved to the file. And sublist elements are columns in a row.
 
-new_path - путь файла, в который надо записать изменения. Если ввести тот же путь, то изменения сохранятся в этом файле.
+mode - file opening mode. The default reading mode is 'w'.
 
-replacement_dict - словарь с данными, где ключи словаря - это данные, которые надо заменить, а значение элементов словаря - данные на которые надо заменить.
+
+
+**replace_data(path, new_path, replacement_dict)** - function that accepts dictionary with data, replaces data and saves these changes in a new file.
+
+path - the path of the file from which the data should be taken.
+
+new_path - the path of the file to which the changes should be written. If you enter the same path, the changes will be saved in this file.
+
+replacement_dict - dictionary with data, where dictionary keys are data to be replaced, and dictionary element value is data to be replaced.
