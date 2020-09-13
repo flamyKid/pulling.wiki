@@ -1,35 +1,35 @@
-# Формат .json
-Вызов функции этого формата:
+# The .json format
+Call the function of this format:
 
-**research.json_format.функция(аргументы)**
-## Возможные методы:
-**get_data(path)** - функция, которая возвращает данные из файла, в виде словаря с данными.
+**pulling.json_format.function(arguments)**
+## Possible methods:
+**get_data(path)** is a function that returns data from a file as a data dictionary.
 
-path - путь к нужному файлу.
-
-
-**find_data(path, pattern_list)** - функция, которая возвращает совпадения из данных файла в виде словаря, где ключ - это найденный элемент, а значение - это родитель элемента или значение элемента(для элементов самого первого словаря).
-
-path - путь до нужного файла.
-
-pattern_list - список с шаблонами, где каждый шаблон является отдельным элементом списка.
+path - the path to the desired file.
 
 
-**write_data(path, data_dict, mode='w')** - функция, которая записывает данные в файл и сохраняет его.
+**find_data(path, pattern_list)** - a function that returns matches from a file as a dictionary, where the key is the found element and the value is the parent of the element or the value of the element (for elements of the very first dictionary).
 
-path - путь файла в который надо записать данные.
+path - the path to the required file.
 
-data_dict - словарь с данными, которые нужно записать в файл.
-
-mode - режим открытия файла. По умолчанию стоит режим чтения 'w'.
+pattern_list - a list with templates where each template is a separate element in the list.
 
 
-**replace_data(path, new_path, replacement_dict, mode='w')** - функция, которая принимает словарь с данными, заменяет данные и сохраняет эти изменения в новом файле.
+**write_data(path, data_dict, mode='w')** - a function that writes data to a file and saves it.
 
-path - путь файла из которого надо взять данные.
+path - the path of the file to which the data should be written.
 
-new_path - путь файла, в который надо записать изменения. Если ввести тот же путь, то изменения сохранятся в этом файле.
+data_dict - dictionary with data, which should be written to a file.
 
-replacement_dict - словарь со значениями, где ключи словаря - это значение, которое надо заменить, а значение элемента словаря - значение на которое надо заменить.
+mode - open file mode. The default mode is reading 'w'.
 
-mode - режим открытия файла. По умолчанию стоит режим чтения 'w'.
+
+**replace_data(path, new_path, replacement_dict, mode='w')** - function that accepts dictionary with data, replaces data and saves these changes in new file.
+
+path - the path of the file from which the data should be taken.
+
+new_path - the path of the file, in which the changes should be written. If you enter the same path, the changes will be saved in this file.
+
+replacement_dict - dictionary with values, where dictionary keys are the value to be replaced, and dictionary element value is the value to be replaced.
+
+mode - file opening mode. The default reading mode is 'w'.
