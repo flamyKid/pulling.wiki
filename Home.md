@@ -1,16 +1,16 @@
-# ReSearch documentation
-**ReSearch** is an open source python repository for extracting data from files and web pages.
+# Pulling documentation
+**Pulling** is an open source python repository for extracting data from files and web pages.
 To start using the repository, first install python from its [official page](https://www.python.org/downloads/). After that, install the research package through the console.</p>
 
-**> pip install research**
+**> pip install pulling**
 
 After that you need to import it into a file:
 
-**import research**
+**import pulling**
 
 The repository is divided into parts related to formats and operations. This is what a general function call looks like:
 
-**research.format.method(arguments)**
+**pulling.format.method(arguments)**
 
 In the menu you will find possible formats and operations.
 # Communication
