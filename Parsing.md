@@ -1,14 +1,14 @@
-# Парсинг текста
-Вызов функции для парсинга данных с веб-страниц:
-**research.parsing.функция(аргументы)**
-## Возможные методы:
-**get_text(url)** - функция, которая возвращает текст из страницы, в виде списка, где элементы списка - это информация из тегов(h, p, a, img, span). У элементов с ссылками адреса сохраняются в словарь, который тоже добавляется с список.
+# Text parsing
+Call the function to parse data from web pages:
+**pulling.parsing.function(s) **
+## Possible methods:
+**get_text(url)** is a function that returns text from a page as a list where list elements are information from tags (h, p, a, img, span). Elements with links have addresses saved in the dictionary, which is also added from the list.
 
-url - адрес нужной страницы.
+url - the address of the desired page.
 
 
-**find_text(url, pattern_list)** - функция, которая возвращает совпадения из тегов страницы в виде словаря, где ключ - это совпадение, а значение - это шаблон поиска по которому было найдено совпадение или ссылка, содержащаяся в теге.
+**find_text(url, pattern_list)** - a function that returns matches from page tags as a dictionary, where the key is a match, and the value is a search pattern by which a match or a link contained in a tag was found.
 
-url - адрес нужной страницы.
+url is the address of the required page.
 
-pattern_list - список с шаблонами, где каждый шаблон является отдельным элементом.
+pattern_list - a list with templates where each template is a separate element.
