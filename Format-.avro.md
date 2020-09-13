@@ -1,39 +1,39 @@
-# Формат .avro
-Вызов функции этого формата:
+# The .avro format
+Call the function of this format:
 
-**research.avro_format.функция(аргументы)**
-## Возможные методы:
-**get_data(path, schema)** - функция, которая возвращает данные из файла, в виде списка, где элементы списка - это словари в файле.
+**research.avro_format.function(arguments)**
+## Possible methods:
+**get_data(path, schema)** is a function that returns data from a file as a list, where list elements are dictionaries in the file.
 
-path - путь к нужному файлу.
+path - the path to the desired file.
 
-schema - схема, описывающая сериализуемую\десериализуемую структуру данных.
-
-
-**find_data(path, schema, pattern_list)** - функция, которая возвращает совпадения из данных файла в виде словаря, где ключ - это шаблон поиска, а значение - это словарь из файла, который был найден по шаблону.
-
-path - путь до нужного файла.
-
-schema - схема, описывающая сериализуемую\десериализуемую структуру данных.
-
-pattern_list - список с шаблонами, где каждый шаблон является отдельным элементом списка.
+schema - a scheme describing data structure.
 
 
-**write_data(path, schema, data_list, mode='wb')** - функция, которая записывает данные в файл и сохраняет его.
+**find_data(path, schema, pattern_list)** - a function, which returns coincidences from file data as a dictionary, where the key is a search template and the value is a dictionary from the file, which was found by the template.
 
-path - путь файла в который надо записать данные.
+path - the path to the required file.
 
-data_list - список со словарями данных, которые нужно сохранить в файле.
+schema - a scheme, describing data structure.
 
-mode - режим открытия файла. Можно открывать только в бинарном режиме. По умолчанию стоит режим чтения 'wb'.
+pattern_list - a list with templates where each template is a separate list element.
 
 
-**replace_data(path, schema, new_path, replacement_dict)** - функция, которая принимает словарь с данными, заменяет данные и сохраняет эти изменения в новом файле.
+**write_data(path, schema, data_list, mode='wb')** - a function that writes data to a file and saves it.
 
-path - путь файла из которого надо взять данные.
+path - the path of the file where the data should be written to.
 
-schema - схема, описывающая сериализуемую\десериализуемую структуру данных.
+data_list - a list with dictionaries of data to be saved to the file.
 
-new_path - путь файла, в который надо записать изменения. Если ввести тот же путь, то изменения сохранятся в этом файле.
+mode - file opening mode. You can open it only in binary mode. The default mode is reading 'wb'.
 
-replacement_dict - словарь с данными, где ключи словаря - это значение, которое надо заменить, а значение элементов словаря - данные на которые надо заменить.
+
+**replace_data(path, schema, new_path, replacement_dict)** - function that accepts dictionary with data, replaces data and saves these changes in a new file.
+
+path - the path of the file from which the data should be taken.
+
+schema - a scheme describing data structure.
+
+new_path - the path of the file, in which the changes should be written. If you enter the same path, the changes will be saved in this file.
+
+replacement_dict - dictionary with data, where dictionary keys are the value to be replaced, and the value of dictionary elements are the data to be replaced.
