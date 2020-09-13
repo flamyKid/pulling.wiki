@@ -1,6 +1,6 @@
 # ReSearch documentation
 **ReSearch** is an open source python repository for extracting data from files and web pages.
-To start using the repository, first install python from its [official page] (https://www.python.org/downloads/). After that, install the research package through the console.</p>
+To start using the repository, first install python from its [official page](https://www.python.org/downloads/). After that, install the research package through the console.</p>
 
 **> pip install research**
 
