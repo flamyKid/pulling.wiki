@@ -1,4 +1,4 @@
-# .txt format
+# The .txt format
 
 Call the function of this format:
 
