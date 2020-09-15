@@ -6,11 +6,11 @@ To start using the repository, first install python from its [official page](htt
 
 After that you need to import it into a file:
 
-**import pulling**
+**from pulling import format**
 
 The repository is divided into parts related to formats and operations. This is what a general function call looks like:
 
-**pulling.format.method(arguments)**
+**format.method(arguments)**
 
 In the menu you will find possible formats and operations.
 # Communication
