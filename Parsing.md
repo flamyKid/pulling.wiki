@@ -1,6 +1,7 @@
 # Text parsing
 Call the function to parse data from web pages:
 **pulling.parsing.function(s) **
+
 ## Possible methods:
 **get_text(url)** is a function that returns text from a page as a list where list elements are information from tags (h, p, a, img, span). Elements with links have addresses saved in the dictionary, which is also added from the list.
 
