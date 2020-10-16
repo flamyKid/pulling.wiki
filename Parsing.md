@@ -3,7 +3,7 @@ Call the function to parse data from web pages:
 **pulling.parsing.function(s) **
 
 ## Possible methods:
-**get_text(url)** - a function returning two dictionaries, the first with text from tags (p, h, span) and the second with lists containing links from tags (img, audio, video) and links from tag(a).
+**get_text(url)** - a function returning two dictionaries, the first with text from tags (p, h, b, big, small, i, strong, sub, sup, ins, del, span) and the second with lists containing links from tags (img, audio, video) and links from tag(a).
 
 url - the address of the desired page.
 
