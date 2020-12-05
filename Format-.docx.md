@@ -1,7 +1,7 @@
 # The .docx format
 Call the function of this format:
 
-**pulling.docx_format.function(arguments)**
+**pulling.DOCX.function(arguments)**
 ## Possible methods:
 **get_text(path)** is a function that returns text from a file as a list, where list elements are sentences in the file.
 
