@@ -1,7 +1,7 @@
 # The .csv format
 Call the function of this format:
 
-**pulling.csv_format.function(arguments)**
+**pulling.CSV.function(arguments)**
 ## Possible methods:
 **get_data(path)** is a function that returns data from a file as a list, where each sublist is a row from the file and the sublist elements are columns in a row.
 
