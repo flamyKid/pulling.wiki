@@ -1,7 +1,7 @@
 # The .json format
 Call the function of this format:
 
-**pulling.json_format.function(arguments)**
+**pulling.JSON.function(arguments)**
 ## Possible methods:
 **get_data(path)** is a function that returns data from a file as a data dictionary.
 
