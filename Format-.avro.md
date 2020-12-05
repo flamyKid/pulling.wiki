@@ -1,7 +1,7 @@
 # The .avro format
 Call the function of this format:
 
-**pulling.avro_format.function(arguments)**
+**pulling.AVRO.function(arguments)**
 ## Possible methods:
 **get_data(path, schema)** is a function that returns data from a file as a list, where list elements are dictionaries in the file.
 
