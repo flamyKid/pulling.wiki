@@ -28,7 +28,7 @@ data_list - a list with dictionaries of data to be saved to the file.
 mode - file opening mode. You can open it only in binary mode. The default mode is reading 'wb'.
 
 
-**replace_data(path, schema, new_path, replacement_dict)** - function that accepts dictionary with data, replaces data and saves these changes in a new file.
+**replace_data(path, schema, new_path, replacement_dict)** - function that accepts dictionary with data, replaces data, saves these changes in a new file and returns the changed schema.
 
 path - the path of the file from which the data should be taken.
 
