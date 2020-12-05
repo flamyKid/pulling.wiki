@@ -2,7 +2,7 @@
 
 Call the function of this format:
 
-**pulling.txt_format.function(arguments)**
+**pulling.TXT.function(arguments)**
 ## Possible methods:
 **get_text(path, coding='utf-8')** is a function that returns text from a file as a list where list elements are sentences in the file.
 
