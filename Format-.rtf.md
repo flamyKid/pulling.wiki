@@ -3,7 +3,7 @@ Call the function of this format:
 
 **pulling.rtf_format.function(arguments)**
 ## Possible methods:
-**get_text(path, coding='utf-8')** - is a function that returns a list of text from a file where each sublist is a string of text.
+**get_text(path, coding='utf-8')** - is a function that returns text from a file as a list where list elements are sentences in the file.
 
 path - the path to the required file.
 
