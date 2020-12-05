@@ -1,7 +1,7 @@
 # The .pdf format
 Call the function of this format:
 
-**pulling.pdf_format.function(arguments)**
+**pulling.PDF.function(arguments)**
 ##Various methods:
 **get_text(path)** is a function that returns text from a file as a list, where list elements are sentences in the file.
 
