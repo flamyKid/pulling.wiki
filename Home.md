@@ -19,7 +19,7 @@ In the future, I want to work with .orc .rcf .parquet .feather (and one day .doc
 ## Communication
 If you have any questions about pulling or have problems, please, write adequately! Thank you very much for your understanding.
 
-You can support me or omit me in my profiles:
+You can support me in my profiles:
 
 gmail - ryaboshapkoseraph@gmail.com
 
