@@ -1,4 +1,3 @@
-# The .avro format
 Call the functions of this format:
 
 > **import pulling.Avro as avro**
