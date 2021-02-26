@@ -1,4 +1,3 @@
-# The .rtf format
 Call the functions of this format:
 
 > **import pulling.Rtf as rtf**
