@@ -1,4 +1,3 @@
-# The .txt format
 Call the functions of this format:
 
 > **import pulling.Txt as txt**
