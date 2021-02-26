@@ -1,4 +1,3 @@
-# The .pdf format
 Call the functions of this format:
 
 > **import pulling.Pdf as pdf**
