@@ -1,4 +1,3 @@
-# The .json format
 Call the functions of this format:
 
 > **import pulling.Json as json**
