@@ -1,4 +1,3 @@
-# The .docx format
 Call the functions of this format:
 
 > **import pulling.Docx as docx**
