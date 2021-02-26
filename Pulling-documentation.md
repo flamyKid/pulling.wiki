@@ -1,4 +1,3 @@
-# Pulling documentation
 **Pulling** is an open source python repository for working with files of different extensions. 
 The repository now supports .txt .rtf .pdf .docx .csv .avro .json formats.
 
