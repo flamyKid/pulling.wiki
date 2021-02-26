@@ -1,4 +1,3 @@
-# The .csv format
 Call the functions of this format:
 
 > **import pulling.Csv as csv**
