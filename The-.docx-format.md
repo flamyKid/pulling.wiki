@@ -1,10 +1,10 @@
 Call the functions of this format:
 
 ```python
-import pulling.Docx as docx
+import pulling.Json as json
 
-docx.function(arguments)
-result = docx.function(arguments)
+json.function(arguments)
+result = json.function(arguments)
 ```
 ## Possible methods:
 **get_text(** *path* **)** is a function that returns text from a file as a list, where list elements are sentences in the file.
